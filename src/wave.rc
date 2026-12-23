@@ -1,0 +1,2 @@
+#define IDI_WAVE_ICON 100
+IDI_WAVE_ICON ICON "wave.ico"

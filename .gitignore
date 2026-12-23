@@ -1,0 +1,15 @@
+# Build & IDE artifacts
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.obj
+*.exe
+*.ilk
+*.exp
+*.lib
+*.dll
+wave_config.ini
