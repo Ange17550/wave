@@ -1,4 +1,4 @@
-# Wave (v0.5)
+# Wave Beta (v0.5)
 
 Application C++20 native Windows de **bureau distant et streaming de jeux à faible latence** sur réseau local (LAN / Wi-Fi), avec intégration directe aux **bureaux virtuels Windows (`Win + Tab`)**.
 
