@@ -1,4 +1,8 @@
-# Wave Beta (v0.5)
+<p align="center">
+  <img src="assets/banner.jpg" alt="Wave" width="100%" />
+</p>
+
+# Wave (v0.5)
 
 Application C++20 native Windows de **bureau distant et streaming de jeux à faible latence** sur réseau local (LAN / Wi-Fi), avec intégration directe aux **bureaux virtuels Windows (`Win + Tab`)**.
 
@@ -15,6 +19,7 @@ Application C++20 native Windows de **bureau distant et streaming de jeux à fai
   - Microphone bidirectionnel Client → Hôte (`Mic: ON/OFF`).
 - **Manette Xbox One (XInput)** :
   - Lecture XInput à 120 Hz + bouton Xbox Guide + retour de vibrations.
+  - Émulation native de manette Xbox 360 côté hôte via **ViGEmClient** intégré (nécessite le pilote [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) sur le PC hôte), avec bascule automatique sur clavier/souris (`SendInput`) si ViGEmBus n'est pas installé.
 - **Mode Jeu / FPS (`F8`)** :
   - Verrouille le curseur et transmet les déplacements bruts (`WM_INPUT` Raw Input) pour les jeux 3D/FPS.
 - **Sécurité & Productivité** :
